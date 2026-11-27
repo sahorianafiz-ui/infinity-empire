@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100817">
+  <meta name="description" content="The Infinity Empire — cosmic streetwear and exclusive Titan collectibles.">
+  <title>THE INFINITY EMPIRE — Power Has a Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement"><span class="pulse-dot"></span> THE TITAN'S COLLECTION IS NOW OPEN <span class="announcement-end">✦</span> FREE SHIPPING ON ORDERS OVER $100</div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Infinity Empire home">
+      <span class="brand-mark">✦</span><span>INFINITY<span class="brand-accent"> EMPIRE</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#shop">SHOP</a>
+      <a href="#stones">THE SIX</a>
+      <a href="#armory">TITAN ARMORY</a>
+      <a href="#story">OUR STORY</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="cart-button" id="cartOpen" aria-label="Open shopping bag">BAG <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-stars"></div>
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> POWER IS NOT GIVEN. IT IS CLAIMED.</p>
+        <h1>THE UNIVERSE<br><em>IS YOURS.</em></h1>
+        <p class="hero-copy">A collection forged in cosmic energy. Discover the six stones, elevate your style, and enter the Titan's private armory.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#shop">EXPLORE THE COLLECTION <span>↗</span></a>
+          <a class="text-link" href="#stones">DISCOVER THE SIX <span>↓</span></a>
+        </div>
+        <div class="hero-meta"><span>01 / 06</span><span class="meta-line"></span><span>THE POWER ERA</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract glowing purple cosmic energy artwork">
+        <div class="energy-ring ring-a"></div><div class="energy-ring ring-b"></div>
+        <div class="power-core"><span>✦</span></div>
+        <div class="floating-label label-top">POWER<br><b>UNLEASHED</b></div>
+        <div class="floating-label label-bottom">THE POWER STONE <span>●</span></div>
+      </div>
+      <a class="scroll-cue" href="#shop">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="ticker" aria-label="Brand statement"><div>ONE UNIVERSE <b>✦</b> SIX STONES <b>✦</b> INFINITE STYLE <b>✦</b> ONE TITAN <b>✦</b> ONE UNIVERSE <b>✦</b> SIX STONES <b>✦</b> INFINITE STYLE <b>✦</b> ONE TITAN <b>✦</b></div></section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE EVERYDAY UNIFORM</p><h2>POWER YOUR <em>LOOK.</em></h2></div>
+        <p class="section-intro">Cosmic attitude. Everyday comfort. Discover the core collection built for those who were never meant to blend in.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="filter-tabs" id="categoryFilters">
+          <button class="filter-tab active" data-category="all">ALL ITEMS</button>
+          <button class="filter-tab" data-category="hoodie">HOODIES</button>
+          <button class="filter-tab" data-category="shirt">T-SHIRTS</button>
+          <button class="filter-tab" data-category="mask">MASKS</button>
+          <button class="filter-tab" data-category="accessory">ACCESSORIES</button>
+        </div>
+        <label class="sort-control">SORT BY <select id="sortSelect"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="center-action"><button class="button button-outline" id="showAllProducts">VIEW ALL PRODUCTS <span>↗</span></button></div>
+    </section>
+
+    <section class="stone-section" id="stones">
+      <div class="section section-inner">
+        <div class="section-heading light-heading">
+          <div><p class="eyebrow">SIX COLORS. SIX PERSONALITIES.</p><h2>CHOOSE YOUR <em>STONE.</em></h2></div>
+          <p class="section-intro">Every stone has a story. Every color has a force. Find the one that matches your energy.</p>
+        </div>
+        <div class="stone-grid">
+          <button class="stone-card power" data-stone="Power"><span class="stone-gem">✦</span><span class="stone-number">01 / POWER</span><strong>POWER</strong><small>UNSTOPPABLE ENERGY</small><span class="stone-arrow">↗</span></button>
+          <button class="stone-card space" data-stone="Space"><span class="stone-gem">✧</span><span class="stone-number">02 / SPACE</span><strong>SPACE</strong><small>BEYOND BOUNDARIES</small><span class="stone-arrow">↗</span></button>
+          <button class="stone-card reality" data-stone="Reality"><span class="stone-gem">◈</span><span class="stone-number">03 / REALITY</span><strong>REALITY</strong><small>MAKE YOUR OWN RULES</small><span class="stone-arrow">↗</span></button>
+          <button class="stone-card soul" data-stone="Soul"><span class="stone-gem">◇</span><span class="stone-number">04 / SOUL</span><strong>SOUL</strong><small>FEEL EVERY MOMENT</small><span class="stone-arrow">↗</span></button>
+          <button class="stone-card time" data-stone="Time"><span class="stone-gem">◉</span><span class="stone-number">05 / TIME</span><strong>TIME</strong><small>OWN YOUR MOMENT</small><span class="stone-arrow">↗</span></button>
+          <button class="stone-card mind" data-stone="Mind"><span class="stone-gem">✺</span><span class="stone-number">06 / MIND</span><strong>MIND</strong><small>THINK BEYOND</small><span class="stone-arrow">↗</span></button>
+        </div>
+        <p class="stone-note">SELECT A STONE TO FILTER THE COLLECTION</p>
+      </div>
+    </section>
+
+    <section class="armory-section" id="armory">
+      <div class="armory-glow"></div>
+      <div class="armory-content">
+        <p class="eyebrow gold-eyebrow">A PRIVATE COLLECTION OF THE TITAN</p>
+        <h2>THE TITAN<br><em>ARMORY.</em></h2>
+        <p>Not made for the ordinary. A premium showcase of legendary artifacts, royal armor, and objects worthy of the throne.</p>
+        <a href="#armoryProducts" class="button button-gold">ENTER THE ARMORY <span>↗</span></a>
+      </div>
+      <div class="armory-symbol"><div class="gold-ring"></div><div class="gold-gauntlet">♜</div><span>THE TITAN'S SEAL</span></div>
+    </section>
+
+    <section class="section armory-products-section" id="armoryProducts">
+      <div class="section-heading">
+        <div><p class="eyebrow gold-eyebrow">ARTIFACTS OF LEGEND</p><h2>BUILT FOR A <em>TITAN.</em></h2></div>
+        <p class="section-intro">Collector pieces inspired by the Mad Titan's universe. Designed to command attention.</p>
+      </div>
+      <div class="product-grid armory-grid" id="armoryGrid"></div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-mark">✦</div>
+      <div><p class="eyebrow">THE INFINITY EMPIRE MANIFESTO</p><h2>DON'T FOLLOW<br>THE <em>UNIVERSE.</em></h2><p>Set your own orbit. The Infinity Empire is a fan-inspired concept store celebrating bold design, cosmic color, and collectible culture. Find your stone. Claim your style.</p><a class="text-link" href="#home">BACK TO THE TOP ↑</a></div>
+      <div class="story-stat"><strong>06</strong><span>STONES<br>ONE UNIVERSE</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span class="brand-mark">✦</span><span>INFINITY<span class="brand-accent"> EMPIRE</span></span></a>
+    <p>POWER HAS A STYLE.</p>
+    <div class="footer-links"><a href="#shop">Shop</a><a href="#stones">The Six</a><a href="#armory">Armory</a><a href="#story">About</a></div>
+    <small>© <span id="year"></span> INFINITY EMPIRE. FAN-CONCEPT DEMO STORE. NOT AN OFFICIAL MARVEL PRODUCT.</small>
+  </footer>
+
+  <div class="search-panel" id="searchPanel" aria-hidden="true">
+    <div class="search-panel-inner"><label for="searchInput">SEARCH THE EMPIRE</label><button class="close-button" id="searchClose" aria-label="Close search">×</button><input id="searchInput" type="search" placeholder="Try 'Power hoodie' or 'Gauntlet'"><div id="searchResults" class="search-results"></div></div>
+  </div>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR COLLECTION</p><h3>SHOPPING BAG <span id="drawerCount">(0)</span></h3></div><button class="close-button" id="cartClose" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="subtotal"><span>SUBTOTAL</span><strong id="cartSubtotal">$0.00</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="button button-primary checkout-button" id="checkoutButton">PROCEED TO CHECKOUT ↗</button><button class="continue-shopping" id="continueShopping">CONTINUE SHOPPING</button></div>
+  </aside>
+
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+    <div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-button modal-close" id="modalClose" aria-label="Close product details">×</button>
+      <div class="modal-art" id="modalArt"></div>
+      <div class="modal-info"><p class="eyebrow" id="modalCategory">COLLECTION</p><h3 id="modalTitle">Product title</h3><div class="modal-price" id="modalPrice"></div><p id="modalDescription"></p><div class="modal-actions"><button class="button button-primary" id="modalAdd">ADD TO BAG</button><button class="button button-outline" id="modalCloseAlt">KEEP EXPLORING</button></div><small>Demo product listing. Checkout is not connected to a payment provider.</small></div>
+    </div>
+  </div>
+
+  <button class="chat-launcher" id="chatLauncher" aria-label="Open Titan support chat">✦<span>ASK THE TITAN</span></button>
+  <section class="chat-widget" id="chatWidget" aria-label="Demo customer support chat" aria-hidden="true">
+    <div class="chat-header"><div><strong>THE TITAN'S DESK</strong><small>Empire support · demo</small></div><button id="chatClose" class="chat-close" aria-label="Close chat">×</button></div>
+    <div class="chat-messages" id="chatMessages"><div class="chat-bubble bot">Welcome to the Empire. What can I help you find?</div></div>
+    <form id="chatForm" class="chat-form"><input id="chatInput" type="text" placeholder="Message the Empire..." autocomplete="off" required><button aria-label="Send message">➤</button></form>
+    <p class="chat-disclaimer">Demo assistant: replies are automated and not sent to a real support team.</p>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
